@@ -1,2 +1,2 @@
 # NesEmulatorC
-use c to developer NES emulator
+use c to develope NES emulator
